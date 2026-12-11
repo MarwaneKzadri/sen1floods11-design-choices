@@ -1,0 +1,6 @@
+P26_none vs P26_se [test]: n=87 chips, mean per-chip IoU 0.4141 vs 0.4201, Wilcoxon p=0.6227
+P26_none vs P26_se [bolivia]: n=15 chips, mean per-chip IoU 0.3585 vs 0.4062, Wilcoxon p=0.1961
+P26_none vs P26_cbam [test]: n=87 chips, mean per-chip IoU 0.4141 vs 0.4067, Wilcoxon p=0.1153
+R24_tversky vs R24_dice [val]: n=82 chips, mean per-chip IoU 0.4083 vs 0.3999, Wilcoxon p=0.03934
+R24_tversky vs R24_dicebce [val]: n=83 chips, mean per-chip IoU 0.4034 vs 0.3987, Wilcoxon p=0.2046
+R24_dicebce vs R24_tversky [bolivia]: n=15 chips, mean per-chip IoU 0.3517 vs 0.3296, Wilcoxon p=0.1159

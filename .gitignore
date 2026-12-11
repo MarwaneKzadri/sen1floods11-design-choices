@@ -1,0 +1,10 @@
+/data/
+/checkpoints/
+/runs/
+/jobs/
+/oar_logs/
+*.pt
+*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

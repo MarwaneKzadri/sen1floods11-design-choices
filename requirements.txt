@@ -1,0 +1,9 @@
+# Main dependencies (see requirements-lock.txt for the exact versions used in the paper)
+torch
+segmentation-models-pytorch
+albumentations>=2.0   # GaussNoise(std_range=...) API; all experiments used 2.0.8
+rasterio
+numpy
+pandas
+scipy
+fvcore

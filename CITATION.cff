@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Controlled Comparison of Encoder Backbones, Training Configurations, and Attention Mechanisms for SAR-Based Flood Segmentation Using the Sentinel-1 Sen1Floods11 Dataset"
+authors:
+  - family-names: Kzadri
+    given-names: Marwane
+    orcid: "https://orcid.org/0009-0007-1307-0242"
+  - family-names: Begdouri
+    given-names: Ahlame
+  - family-names: El Fazazy
+    given-names: Khalid
+  - family-names: Tairi
+    given-names: Hamid
+  - family-names: Riffi
+    given-names: Jamal
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

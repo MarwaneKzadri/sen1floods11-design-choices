@@ -1,0 +1,63 @@
+{
+  "config": {
+    "module": "triplet",
+    "seed": 2024,
+    "checkpoint": "/home/mkzadri/sar-attention-experiments/checkpoints_phase26_fixed/phase26_triplet_seed2024_best.pt"
+  },
+  "best_epoch": 89,
+  "train_minutes": 0.0,
+  "saved_val_iou": 0.6748601226889133,
+  "val": {
+    "iou": 0.6748421741364286,
+    "f1": 0.8058576319101666,
+    "precision": 0.7660952486832332,
+    "recall": 0.8499735207956721,
+    "miou": 0.8125094367611922,
+    "accuracy": 0.9548458528016517,
+    "iou_excl_permanent": 0.5935443466130712,
+    "recall_excl_permanent": 0.7994196305062863,
+    "recall_permanent_water": 0.9845414897186014,
+    "n_permanent_water_px": 611055,
+    "tp": 1901905,
+    "fp": 580691,
+    "fn": 335700,
+    "tn": 17476429
+  },
+  "test": {
+    "iou": 0.6804854060115687,
+    "f1": 0.8098676770143687,
+    "precision": 0.7881089365141761,
+    "recall": 0.8328619956891798,
+    "miou": 0.8129441633141528,
+    "accuracy": 0.9510900692081982,
+    "iou_excl_permanent": 0.5628513082218862,
+    "recall_excl_permanent": 0.7456481448704418,
+    "recall_permanent_water": 0.9944807526812379,
+    "n_permanent_water_px": 899398,
+    "tp": 2137208,
+    "fp": 574610,
+    "fn": 428893,
+    "tn": 17376656
+  },
+  "bolivia": {
+    "iou": 0.665765754395328,
+    "f1": 0.79935099234526,
+    "precision": 0.7872978712516631,
+    "recall": 0.8117789053431356,
+    "miou": 0.7957867988871451,
+    "accuracy": 0.935360544526059,
+    "iou_excl_permanent": 0.6544501315950545,
+    "recall_excl_permanent": 0.8052401315092736,
+    "recall_permanent_water": 0.9045440886781744,
+    "n_permanent_water_px": 29951,
+    "tp": 369249,
+    "fp": 99759,
+    "fn": 85615,
+    "tn": 2313192
+  },
+  "efficiency": {
+    "params_M": 14.326573,
+    "GFLOPs": 21.504577536,
+    "ms_per_chip": 1574.7104336299526
+  }
+}
